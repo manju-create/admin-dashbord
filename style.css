@@ -1,0 +1,61 @@
+.icon{
+    width: 40px;    /* size */
+  height: 40px;
+  fill: blue;    
+}
+.side{
+    display: grid;
+    grid-template-rows:20px;
+    grid-template-columns: 30px 50px;
+    margin-top: 50px;
+    margin-left: 50px;
+    row-gap: 20px;
+    }
+.active{
+   width: 20px;    /* size */
+  height: 20px;
+  
+  
+}
+.bar{
+  display: grid;
+    grid-template-rows:20px;
+    grid-template-columns: 30px 50px;
+    margin-left: 50px;
+    margin-top: 50px;
+    row-gap: 20px;
+}
+.container{
+  margin-top: 30px;
+  
+  display: grid;
+  grid-template-columns:250px 1000px;
+ 
+}
+.profile{
+  width:60px;
+  height:60px;
+}
+.header{
+  display:flex;
+  gap:10px;
+
+}
+.search{
+  height:20px;
+}
+.right{
+  display:flex;
+  align-items: right;
+  margin-left: auto;
+  gap:10px;
+}
+.DASHBOARD{
+  display:flex;
+  margin-left: 20px;
+  }
+
+  .db{
+    margin-top:13px;
+  }
+  .
